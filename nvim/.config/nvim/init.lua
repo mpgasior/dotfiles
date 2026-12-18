@@ -75,7 +75,7 @@ require('yazi').setup({
   },
 })
 vim.keymap.set("n", "<leader>-", "<CMD> Yazi<CR>", { desc = "Open yazi at current file" })
-vim.keymap.set("n", "<leader>wd", "<CMD> Yazi cwd<CR>", { desc = "Open yazi at current working dir" })
+vim.keymap.set("n", "<leader>=", "<CMD> Yazi cwd<CR>", { desc = "Open yazi at current working dir" })
 
 require('nvim-tree').setup({
   hijack_netrw = false,
@@ -96,7 +96,7 @@ cmp.setup({
     nerd_font_variant = "mono",
   },
   completion = { documentation = { auto_show = true }, ghost_text = { enabled = true } },
-  signature = { enabled = true },
+  signature = { enabled = true, window = { show_documentation = true }, },
   sources = {
     default = { "lsp", "path", "snippets", "buffer" },
   },
